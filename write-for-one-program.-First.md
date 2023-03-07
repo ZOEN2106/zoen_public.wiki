@@ -13,6 +13,8 @@
 >- **资源探索者**&emsp; &emsp; &emsp;&emsp;根据运营策划的规划对进行资源热度评估，筛选出最有价值的信息。
 >- **资源整合发布者** &emsp; &emsp;主要负责资源的download and upload；**_（并保证资源的合法性）_**
 >- **资源后期处理者** &emsp; &emsp;对不合法的资源进行整改，或对资源进行剪辑等二次创作。
+[C:\Users\ZOEN0309\Desktop\IMG_0211(20230307-115925)](https://user-images.githubusercontent.com/95062020/223317707-5b0afe66-aa75-446a-9e7b-618466d99b57.PNG)
+
 
 ***
 ## 3项目收益分配
